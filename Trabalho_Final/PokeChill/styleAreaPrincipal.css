@@ -1,0 +1,34 @@
+#containerAreaPrincipal {
+    background-color: blueviolet;
+    width: 100%;
+    height: 257px;
+
+}
+
+#areaPrincipal {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    z-index: 1;
+
+}
+
+#areaPrincipal h2 {
+    margin-block: 10px;
+    padding-top: 30px;
+    margin-left: 120px;
+}
+
+.areaDeCaptura {
+
+    margin-block: 25px;
+    margin-left: 120px;
+    padding: 10px;
+    border-style: hidden;
+
+    background-color: chartreuse;
+
+    text-indent: 5px;
+}

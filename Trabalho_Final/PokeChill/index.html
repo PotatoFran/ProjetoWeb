@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Pokechill</title>
+
+    <link rel="stylesheet" href="./styleMenuAuxiliar.css">
+    <link rel="stylesheet" href="./styleAreaPrincipal.css">
+
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <nav id="containerMenuAuxiliar">
+
+        <input type="button" id="buttonMenuAuxiliar" value=" + ">
+
+        <div id="menuAuxiliar">
+            <h2>Menu</h2>
+            <p>Pokémons</p>
+            <p>Itens</p>
+            <p>Configurações</p>
+        </div>
+
+    </nav>
+
+
+
+    <main id="containerAreaPrincipal">
+
+        <div id="areaPrincipal">
+
+            <h2>Área principal</h2>
+
+            <!-- Modal para Área de Captura 1 -->
+            <input type="button" class="areaDeCaptura" id="areaDeCaptura1" value="Área de captura 1">
+
+            <dialog id="modalAreaDeCaptura1">
+                <h2>Área de Captura 1</h2>
+                <p>Essa vai ser a área de captura número um!</p>
+                <button id="entrarJogoArea2">Entrar</button>
+                <br>
+                <br>
+                <button id="fecharModalAreaDeCaptura1">Sair</button>
+            </dialog>
+
+
+            <!-- Modal para Área de Captura 2 -->
+            <input type="button" class="areaDeCaptura" id="areaDeCaptura2" value="Área de captura 2">
+
+            <dialog id="modalAreaDeCaptura2">
+                <h2>Área de Captura 2</h2>
+                <p>Essa vai ser a área de captura número dois!</p>
+                <button id="entrarJogoArea2">Entrar</button>
+                <br>
+                <br>
+                <button id="fecharModalAreaDeCaptura2">Sair</button>
+            </dialog>
+
+        </div>
+    </main>
+
+    <script src="./scriptMenuAuxiliar.js"></script>
+    <script src="./scriptAreaPrincipal.js"></script>
+
+</body>
+
+
+</html>

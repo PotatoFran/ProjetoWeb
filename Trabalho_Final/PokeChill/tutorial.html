@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+
+<html>
+
+<head>
+    <title>Pokechill</title>
+
+    <link rel="stylesheet" href="./styleTutorial.css">
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <h1>Bem vindo ao Pokechill!</h1>
+
+    <p>Seja bem vindo novo treinador! A sua aventura começa agora!
+        <br>
+        Descubra um mundo novo, com criaturas bem legais e supimpas!
+    </p>
+
+    <form id="formNovoJogador">
+
+        <!-- NOME DO JOGADOR -->
+        <label for="nomeTreinadorNovo">Qual o seu nome?</label>
+        <br>
+        <input type="text" id="nomeTreinadorNovo" required>
+        <br>
+        <br>
+
+        <!-- SENHA DO JOGADOR -->
+        <br>
+        <label>Crie uma senha de segurança:</label>
+        <br>
+        <input type="password" id="senhaTreinadorNovo" required>
+        <br>
+        <br>
+
+        <button type="button" id="limpar">Limpar campos</button>
+        <br>
+        <br>
+        <br>
+
+        <!-- GÊNERO DO JOGADOR -->
+        <label for="generoTreinadorNovo">Qual o seu gênero?</label>
+        <br>
+        <fieldset id="generoJogador">
+            <input type="radio" id="treinadorGeneroMasculino" name="treinadorGenero" value="Masculino" />
+            <label for="treinadorGeneroMasculino">Masculino</label>
+
+            <input type="radio" id="treinadorGeneroFeminino" name="treinadorGenero" value="Feminino" />
+            <label for="treinadorGeneroFeminino">Feminino</label>
+
+            <input type="radio" id="treinadorSemGenero" name="treinadorGenero" value="Nenhum" checked />
+            <label for="treinadorSemGenero">Não quero informar</label>
+        </fieldset>
+        <br>
+        <br>
+
+        <!-- POKEMON INICIAL DO JOGADOR -->
+        <label>Escolha um pokémon para inicar sua jornada!</label>
+        <br>
+        <label for="pokemonsIniciais">Pokémons Iniciais</label>
+        <fieldset id="pokemonsIniciais">
+            <input type="radio" id="pokemonsTutorialBulbasaur" name="pokemonTutorial" value="Bulbasaur" checked />
+            <label for="pokemonsTutorialBulbasaur">Bulbasaur</label>
+
+            <input type="radio" id="pokemonsTutorialCharmander" name="pokemonTutorial" value="Charmander" />
+            <label for="pokemonsTutorialCharmander">Charmander</label>
+
+            <input type="radio" id="pokemonsTutorialSquirtle" name="pokemonTutorial" value="Squirtle" />
+            <label for="pokemonsTutorialSquirtle">Squirtle</label>
+        </fieldset>
+
+
+
+        <!-- ACESSO RÁPIDO DO JOGADOR -->
+
+        <input type="checkbox" name="acessoRapido" id="acessoRapido"> <label for="acessoRapido">Quero o acesso rápido
+            quando entrar no jogo</label>
+
+
+        <br>
+        <br>
+        <br>
+
+
+
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <p>Pronto para a sua aventura?</p>
+
+
+        <button type="submit">Jogar</button>
+
+    </form>
+
+
+    <footer>
+        <p>Projeto bem ruim da Francine :P</p>
+
+    </footer>
+
+
+    <script src="./scriptTutorial.js"></script>
+</body>
+
+
+</html>
